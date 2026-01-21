@@ -1,0 +1,18 @@
+BE
+- init rails app (scaffolded for API)
+- generate posts (title:string, content:string, scheduled_date:date) + model
+- API routes for posts#index (/posts) & posts#show (/post:id) + CORS
+- posts controller
+- test routes with postman
+
+FE
+- initialize react with Vite
+- set up Tailwind (look into optimal way to install)
+- posts index view
+- post show view
+
+BONUS
+- generate photos (url:string, caption:string)
+- add relationship to models
+- update rails controllers
+- update FE to display photos
