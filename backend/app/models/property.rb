@@ -1,6 +1,3 @@
-require "bundler/setup"
-require "openai"
-
 class Property < ApplicationRecord
   after_create :generate_ai_description
 
