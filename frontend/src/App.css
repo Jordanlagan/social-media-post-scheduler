@@ -15,15 +15,41 @@ body {
   min-height: 100vh;
 }
 
-a {
+.main-container {
+  text-align: left;
+}
+
+/* Posts */
+.post-photo {
+  min-width: 120px;
+  max-height: 120px;
+  max-width: 120px;
+}
+.post-inner {
+  padding: 10px;
+}
+.post-inner:hover {
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+  cursor: pointer;
+}
+.post-inner:hover .post-link {
+  text-decoration: underline;
+}
+.post-link {
   font-weight: 500;
   color: #646cff;
   text-decoration: inherit;
 }
-a:hover {
+.post-link:hover {
   color: #535bf2;
 }
-
-.main-container {
-  text-align: left;
+.post-photos figure {
+  max-width: 300px;
+}
+.post-photos .post-photo {
+  min-width: 300px;
+  max-width: 300px;
+  min-height: 300px;
+  max-height: 300px;
+  overflow: hidden;
 }
