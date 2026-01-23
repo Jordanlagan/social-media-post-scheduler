@@ -20,11 +20,7 @@ body {
 }
 
 /* Posts */
-.post-photo {
-  min-width: 120px;
-  max-height: 120px;
-  max-width: 120px;
-}
+
 .post-inner {
   padding: 10px;
 }
@@ -42,14 +38,4 @@ body {
 }
 .post-link:hover {
   color: #535bf2;
-}
-.post-photos figure {
-  max-width: 300px;
-}
-.post-photos .post-photo {
-  min-width: 300px;
-  max-width: 300px;
-  min-height: 300px;
-  max-height: 300px;
-  overflow: hidden;
 }

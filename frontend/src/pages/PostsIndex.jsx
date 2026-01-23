@@ -1,5 +1,6 @@
 import { useState, useEffect, Fragment } from 'react'
 import { Link } from "react-router-dom";
+import PostPhoto from "@/components/PostPhoto";
 
 function PostsIndex() {
   const [posts, setPosts] = useState([]);
@@ -57,12 +58,7 @@ function PostsIndex() {
           </div>
         </div>
         {featuredPhoto && (
-          <div className="post-photo rounded overflow-hidden">
-            <figure>
-              <img className="w-full h-auto aspect-square object-cover" src={`${featuredPhoto.image_url}`} alt="image description" />
-              {/* <figcaption className="mt-1 text-xs text-center text-body">{featuredPhoto.caption}</figcaption> */}
-            </figure>
-          </div>
+          <PostPhoto photoObj={featuredPhoto} />
         )}
       </Link>
     )
@@ -70,7 +66,7 @@ function PostsIndex() {
 
   return (
     <>
-      <div className="main-container">
+      <div className="main-container posts-index">
         <div className="social-media-posts">
           {error ? (<>
             <p className="text-red-500">Error loading posts</p>
